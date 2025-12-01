@@ -57,7 +57,7 @@ const generateIdeas = async () => {
       n_ideas: Number(nIdeas.value) || 10
     }
 
-    const response = await fetch('http://localhost:8000/gift-ideas', {
+    const response = await fetch('https://idea-generator-backend.fly.dev', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json'
